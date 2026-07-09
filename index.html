@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription — Cours d'anglais facile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scanline"></div>
+
+<main class="wrap">
+
+  <header class="head">
+    <div class="prompt"><span class="prompt-sym">&gt;_</span> <span id="typed"></span><span class="cursor">▌</span></div>
+    <div class="trail" id="trail">
+      <span class="crumb active" data-step="1">01 formation</span>
+      <span class="sep">/</span>
+      <span class="crumb" data-step="2">02 infos</span>
+      <span class="sep">/</span>
+      <span class="crumb" data-step="3">03 confirmer</span>
+    </div>
+  </header>
+
+  <section class="card">
+
+    <!-- STEP 1 : choix formation -->
+    <div class="step active" id="step-1">
+      <h1>Quelle formation veux-tu rejoindre ?</h1>
+      <div class="options" id="formation-options">
+
+        <div class="opt-wrap">
+          <label class="opt">
+            <input type="radio" name="formation" value="Informatique / Programmation">
+            <span class="box"></span>
+            <span class="opt-body">
+              <span class="opt-title">Informatique / Programmation</span>
+              <span class="opt-sub">HTML · CSS · JS · React · Termux · IA · déploiement</span>
+            </span>
+          </label>
+          <button type="button" class="details-toggle" data-target="details-info" data-more="en savoir plus (durée, prix, programme) ⌄" data-less="réduire ⌃">en savoir plus (durée, prix, programme) ⌄</button>
+          <div class="details" id="details-info">
+            <div class="details-row"><span class="dt">Durée</span><span class="dd">2 mois, 100% en ligne</span></div>
+            <div class="details-row"><span class="dt">Format</span><span class="dd">Google Meet / Zoom + groupe WhatsApp de suivi. Groupes de 30 (4 groupes, 120 places max).</span></div>
+            <div class="details-row"><span class="dt">Programme</span><span class="dd">HTML → CSS → JavaScript → React → initiation Termux → initiation à l'IA (Claude) → création de sites/apps avec l'IA → introduction GitHub, Vercel, Supabase, Firestore.</span></div>
+            <div class="details-row"><span class="dt">Inclus</span><span class="dd">4 brochures (HTML, CSS, JS, React)</span></div>
+            <div class="details-row"><span class="dt">Prix</span><span class="dd">200 000 GNF au total — inscription 50 000 + formation 100 000 + brochures 50 000</span></div>
+            <div class="details-row"><span class="dt">Paiement</span><span class="dd">En 1 fois ou en 2 tranches (1ère tranche = inscription, solde obligatoire à la 3ème séance)</span></div>
+          </div>
+        </div>
+
+        <div class="opt-wrap">
+          <label class="opt">
+            <input type="radio" name="formation" value="Anglais">
+            <span class="box"></span>
+            <span class="opt-body">
+              <span class="opt-title">Anglais depuis le début</span>
+              <span class="opt-sub">Alphabet · bases essentielles · pratique quotidienne</span>
+            </span>
+          </label>
+          <button type="button" class="details-toggle" data-target="details-anglais" data-more="en savoir plus (durée, prix, programme) ⌄" data-less="réduire ⌃">en savoir plus (durée, prix, programme) ⌄</button>
+          <div class="details" id="details-anglais">
+            <div class="details-row"><span class="dt">Durée</span><span class="dd">2 mois, 100% en ligne</span></div>
+            <div class="details-row"><span class="dt">Format</span><span class="dd">Google Meet / Zoom + groupe WhatsApp de suivi. Groupes de 30.</span></div>
+            <div class="details-row"><span class="dt">Programme</span><span class="dd">Alphabet, bases essentielles, progression pas à pas + exercices pratiques à faire entre les séances.</span></div>
+            <div class="details-row"><span class="dt">Inclus</span><span class="dd">2 brochures</span></div>
+            <div class="details-row"><span class="dt">Prix</span><span class="dd">200 000 GNF au total — inscription 50 000 + formation 100 000 + brochures 50 000</span></div>
+            <div class="details-row"><span class="dt">Paiement</span><span class="dd">En 1 fois ou en 2 tranches</span></div>
+          </div>
+        </div>
+
+      </div>
+      <button class="btn btn-primary" id="to-step-2" disabled>continuer →</button>
+    </div>
+
+    <!-- STEP 2 : questions dynamiques -->
+    <div class="step" id="step-2">
+      <h1 id="step2-title">Tes informations</h1>
+      <form id="info-form" class="fields"></form>
+      <div class="row">
+        <button class="btn btn-ghost" id="back-1">← retour</button>
+        <button class="btn btn-primary" id="to-step-3" disabled>voir le récap →</button>
+      </div>
+    </div>
+
+    <!-- STEP 3 : récap + envoi -->
+    <div class="step" id="step-3">
+      <h1>Vérifie et postule</h1>
+      <div class="recap" id="recap"></div>
+      <div class="row">
+        <button class="btn btn-ghost" id="back-2">← modifier</button>
+        <button class="btn btn-send" id="send-whatsapp">postuler sur WhatsApp ↗</button>
+      </div>
+      <p class="hint">Ça ouvre WhatsApp avec un message déjà rempli — il ne te reste qu'à l'envoyer.</p>
+    </div>
+
+  </section>
+
+  <footer class="foot">Cours D'anglais Facile — inscription 2026</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
